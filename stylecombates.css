@@ -1,0 +1,147 @@
+body {
+      margin: 0;
+      background-color: #faf6f0;
+      color: #d4a359;
+}
+
+.centro {
+    text-align: center;
+}
+
+.izquierda { float: left; margin-right: 15px;  }
+			     
+.derecha { float: right; margin-left: 15px; }
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 150px;
+    background-color: rgb(255, 229, 162);
+}
+
+header h1 {
+  font-size: 32px;
+  margin: 10px 0 5px;
+}
+
+header .datos {
+  color: goldenrod;
+  font-size: 15px;
+}
+
+.logo {
+      font-weight: bold;
+      font-size: 1.2rem;
+}
+
+nav {
+    display: flex;
+    gap: 100px;
+}
+
+nav a {
+    font-size: 20px;
+    text-decoration: none;
+    color: goldenrod;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: goldenrod;
+}
+
+nav {
+    display: flex;
+    gap: 100px;
+}
+
+nav a {
+    font-size: 20px;
+    text-decoration: none;
+    color: goldenrod;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: goldenrod;
+}
+
+.versus-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      padding: 50px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+}
+
+.boxer-img, .boxer-placeholder {
+      width: 250px;
+      height: 350px;
+      object-fit: cover;
+}
+ 
+img {
+      border-radius: 30px;
+}
+.boxer-placeholder {
+      border: 2px solid #ccc;
+      background-color: #eee;
+      border-radius: 30px;
+}
+
+.stats-card {
+      display: flex;
+      flex-direction: column;
+      border: 2px solid goldenrod;
+      width: 100px;
+      background-color: #fff;
+      border-radius: 30px;
+}
+
+.stat-item {
+      padding: 15px 10px;
+      text-align: center;
+      border-bottom: 1px solid goldenrod;
+      color: #333;
+      border-radius: 30px;
+}
+
+.stat-item:last-child {
+      border-bottom: none;
+}
+
+h1 {
+  color: white;
+  text-shadow: 2px 2px 4px #ffa600;
+}
+
+.stat-label {
+      font-size: 0.75rem;
+      color: #666;
+      display: block;
+      margin-bottom: 4px;
+      border-radius: 30px;
+}
+
+.stat-value {
+      font-size: 0.9rem;
+      font-weight: bold;
+      border-radius: 30px;
+}
+
+.vs-text {
+      font-size: 3rem;
+      font-weight: bold;
+      color: #ffffff;
+      margin: 0 10px;
+      text-shadow: 2px 2px 4px #ff9900;
+      
+}
+    

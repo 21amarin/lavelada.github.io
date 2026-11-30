@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entradas - La Velada del Año</title>
+<link rel="stylesheet" href="styleentradas.css">
+<script src="entradas.js" defer></script>
+</head>
+<body>
+
+<header>
+      <h1 style="color:  goldenrod; font-size: 30px; text-align: center;">La Velada del Año VII</h1>
+      <nav>
+          <a style="color: goldenrod" href="VeladaDelAñoVII.html" target="_blank">INICIO</a>
+          <a style="color: goldenrod" href="combates.html" target="_blank">COMBATES</a>
+          <a style="color: goldenrod" href="entradas.html" target="_blank">ENTRADAS</a>
+      </nav>
+</header>
+
+<main class="container">
+  <section aria-label="Zonas de entrada">
+    <div class="tarjetas" id="zonas">
+      <label class="tarjeta">
+        <input type="radio" name="zona" value="65.99" data-nombre="Grada Parte A" checked>
+        <div class="zona-nombre">Grada A</div>
+        <div class="zona-desc">Parte de arriba</div>
+        <div class="zona-precio">65,99 €</div>
+      </label>
+      <label class="tarjeta">
+        <input type="radio" name="zona" value="139.99" data-nombre="Grada Parte B">
+        <div class="zona-nombre">Grada B</div>
+        <div class="zona-desc">Parte de abajo</div>
+        <div class="zona-precio">139,99 €</div>
+      </label>
+      <label class="tarjeta">
+        <input type="radio" name="zona" value="149.99" data-nombre="Zona Pista">
+        <div class="zona-nombre">Zona Pista</div>
+        <div class="zona-desc">Cerca del escenario</div>
+        <div class="zona-precio">149,99 €</div>
+      </label>
+      <label class="tarjeta">
+        <input type="radio" name="zona" value="299.99" data-nombre="VIP Exclusivo">
+        <div class="zona-nombre">VIP Exclusivo</div>
+        <div class="zona-desc">Catering + acceso a palco</div>
+        <div class="zona-precio">299,99 €</div>
+      </label>
+    </div>
+  </section>
+
+  <form id="formulario" novalidate>
+    <div class="fila">
+      <div class="campo">
+        <label for="nombre">Nombre y apellidos</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+        <span class="err-msg" id="err-nombre">Escribe tu nombre y apellidos (mín. 3 caracteres).</span>
+      </div>
+      <div class="campo">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+        <span class="err-msg" id="err-email">Introduce un correo electrónico válido.</span>
+      </div>
+    </div>
+    <div class="fila">
+      <div class="campo">
+        <label for="telefono">Teléfono (9 dígitos)</label>
+        <input type="tel" id="telefono" name="telefono" placeholder="600 000 000" required>
+        <span class="err-msg" id="err-telefono">Introduce un teléfono de 9 a 15 dígitos.</span>
+      </div>
+      <div class="campo">
+        <label for="nacimiento">Fecha de nacimiento</label>
+        <input type="date" id="nacimiento" name="nacimiento" required>
+        <span class="err-msg" id="err-nacimiento">Introduce una fecha válida (debe ser mayor de edad).</span>
+      </div>
+    </div>
+    <div class="campo">
+      <label for="cantidad">Número de entradas (1 a 4)</label>
+      <input type="number" id="cantidad" name="cantidad" min="1" max="4" value="1">
+    </div>
+
+    <div class="condiciones">
+      <input type="checkbox" id="condiciones" required>
+      <label for="condiciones">Acepto las condiciones de la venta de entradas de La Velada del Año.</label>
+    </div>
+    <span class="err-msg" id="err-condiciones" style="margin:-12px 0 16px 28px;">Debes aceptar las condiciones.</span>
+
+    <div class="total-box">
+      <div>
+        <div class="etq">Total</div>
+        <div class="detalle" id="detalle"></div>
+      </div>
+      <div class="importe" id="total"></div>
+    </div>
+
+    <span class="err-msg" id="err-envio">No se ha podido enviar la compra. Inténtalo de nuevo.</span>
+    <button type="submit">Comprar entradas</button>
+  </form>
+
+  <div id="confirmacion">
+    <h2>Compra confirmada</h2>
+    <p>Tus entradas para <strong>La Velada del Año</strong> están reservadas.</p>
+    <div class="resumen" id="resumen"></div>
+    <p>Recibirás un correo con los detalles de la compra.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-content">
+    <p>© 2027 La Velada del Año VII. Todos los derechos reservados.</p>
+    <p>Contacto: info@laveladadelaño.com</p>
+
+    <div class="redes">
+      <a href="https://www.twitch.tv/ibaillanos" class="red">
+        <img src="twitch.png" alt="Twitch" width="30" height="30">
+        <span>@IbaiLlanos</span>
+      </a>
+      <a href="https://twitter.com/LaVeladaDelAñoVII" class="red">
+        <img src="x.png" alt="X" width="30" height="30">
+        <span>@LaVeladaDelAñoVII</span>
+      </a>
+      <a href="https://www.instagram.com/LaVeladaDelAñoVII" class="red">
+        <img src="instagram.png" alt="Instagram" width="30" height="30">
+        <span>@LaVeladaDelAñoVII</span>
+      </a>
+      <a href="https://www.youtube.com/@IbaiLlanos" class="red">
+        <img src="youtube.png" alt="YouTube" width="30" height="30">
+        <span>@IbaiLlanos</span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

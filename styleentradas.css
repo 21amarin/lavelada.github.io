@@ -1,0 +1,269 @@
+body {
+  background: #fff8ec;
+  color: goldenrod;
+  margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 100px;
+}
+
+nav a {
+    font-size: 20px;
+    text-decoration: none;
+    color: goldenrod;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: goldenrod;
+}
+
+nav {
+    display: flex;
+    gap: 100px;
+}
+
+nav a {
+    font-size: 20px;
+    text-decoration: none;
+    color: goldenrod;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: goldenrod;
+}
+
+h1 {
+  color: white;
+  text-shadow: 2px 2px 4px #ffa600;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 150px;
+    background-color: rgb(255, 229, 162);
+}
+
+header h1 {
+  font-size: 32px;
+  margin: 10px 0 5px;
+}
+
+header .datos {
+  color: goldenrod;
+  font-size: 15px;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 25px 15px 60px;
+}
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.tarjeta {
+  background: #fff8ec;
+  border: 1px solid goldenrod;
+  border-radius: 4px;
+  padding: 15px 10px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.tarjeta:hover {
+  border-color: goldenrod;
+}
+
+.tarjeta input {
+  display: none;
+}
+
+.tarjeta .zona-nombre {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.tarjeta .zona-desc {
+  font-size: 12px;
+  color: goldenrod;
+  margin: 5px 0 10px;
+}
+
+.tarjeta .zona-precio {
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.tarjeta.selected {
+  border: 2px solid goldenrod;
+}
+
+form {
+  background: #fff8ec;
+  border: 1px solid goldenrod;
+  border-radius: 6px;
+  padding: 20px;
+}
+
+.fila {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.campo {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+input[type=text],
+input[type=email],
+input[type=tel],
+input[type=date],
+input[type=number] {
+  width: 100%;
+  background: #fff8ec;
+  border: 1px solid goldenrod;
+  border-radius: 4px;
+  color: goldenrod;
+  padding: 10px;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: goldenrod;
+}
+
+input.error {
+  border-color: goldenrod;
+}
+
+.err-msg {
+  display: none;
+  color: #8a5a00;
+  font-size: 12px;
+}
+
+.err-msg.visible {
+  display: block;
+}
+
+.condiciones {
+  margin: 15px 0;
+}
+
+.condiciones label {
+  display: inline;
+  font-size: 14px;
+}
+
+.total-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(218, 165, 32, 0.452);
+  border: 1px solid goldenrod;
+  border-radius: 4px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.total-box .etq {
+  font-size: 14px;
+}
+
+.total-box .importe {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.total-box .detalle {
+  font-size: 12px;
+  color: goldenrod;
+}
+
+button[type=submit] {
+  width: 100%;
+  background: rgba(218, 165, 32, 0.452);
+  color: goldenrod;
+  border: none;
+  border-radius: 4px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button[type=submit]:hover {
+  background: goldenrod;
+}
+
+#confirmacion {
+  display: none;
+  border: 1px solid goldenrod;
+  border-radius: 6px;
+  padding: 25px 20px;
+  text-align: center;
+}
+
+#confirmacion h2 {
+  color: goldenrod;
+}
+
+#confirmacion .resumen {
+  background: rgba(218, 165, 32, 0.452);
+  border-radius: 4px;
+  padding: 15px;
+  margin: 15px 0;
+  text-align: left;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: goldenrod;
+  background-color: #fff8ec;
+  font-size: 16px;
+  border-top: 1px solid goldenrod;
+}
+
+.redes {
+  display: flex;
+  justify-content: center;  
+  flex-wrap: wrap;          
+  gap: 30px;
+  margin-top: 15px;
+}
+
+.red {
+  display: flex;
+  align-items: center;      
+  gap: 8px;
+  text-decoration: none;
+  color: #0e67af;
+}
+
+.red:hover {
+  color: #1e9aff;
+}
